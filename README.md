@@ -120,9 +120,9 @@ export default function Home() {
 }
 ```
 
-## Contributors
+## Support
 
-- [Antoni Silvestrovic (author)](https://github.com/bring-shrubbery)
+Please consider following this project's author, Antoni Silvestrovič on [Github](https://github.com/bring-shrubbery) or [Bluesky](https://bsky.app/profile/bring-shrubbery.bsky.social), or by starring the project to show your ❤️ and support.
 
 ## License
 
